@@ -1,0 +1,29 @@
+{
+  "purpose": "Pilot diverse 2026 registrations — different project types and districts; sections vary by project.",
+  "projects": [
+    {
+      "viewId": "61220",
+      "rera": "PM1180002501969",
+      "project": "BHOOMI AMOGH",
+      "note": "Mixed — Mumbai Suburban"
+    },
+    {
+      "viewId": "60495",
+      "rera": "PR1170002501979",
+      "project": "Rustomjee Vista Bay",
+      "note": "Residential — Mumbai City"
+    },
+    {
+      "viewId": "61862",
+      "rera": "PC1180002502102",
+      "project": "AVVIRAHI PLATINUM",
+      "note": "Commercial-style registration"
+    },
+    {
+      "viewId": "61527",
+      "rera": "PR1180002501965",
+      "project": "Vikhroli Premium Tower A1",
+      "note": "Residential — Mumbai Suburban (different section mix)"
+    }
+  ]
+}

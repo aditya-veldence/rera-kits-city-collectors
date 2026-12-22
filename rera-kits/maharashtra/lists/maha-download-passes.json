@@ -1,0 +1,23 @@
+{
+  "note": "Run with --pass=N (after wave 1). Files already on disk are never downloaded again, so later passes only fetch what earlier ones did not.",
+  "passes": {
+    "1": {
+      "name": "Registration certificate, Form 3, CC",
+      "projectDocuments": true,
+      "uploadedTypeIds": [25, 12],
+      "apiKinds": [
+        "getProjectGeneralDetailsByProjectId.registrationCertificate",
+        "getProjectLandCCDetailsResponse.ccDocument",
+        "getProjectLandCCDetailsResponse.additionalCcDocument"
+      ]
+    },
+    "2": {
+      "name": "IOD approved plans",
+      "uploadedTypeIds": [11]
+    },
+    "3": {
+      "name": "Everything else (not in the skip list)",
+      "all": true
+    }
+  }
+}

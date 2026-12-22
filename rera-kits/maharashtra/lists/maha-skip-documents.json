@@ -1,0 +1,17 @@
+{
+  "note": "Document kinds not downloaded (numbers refer to the document catalog list). Applies to Mumbai and Pune.",
+  "skipUploadedTypeIds": {
+    "31": "7 - Technical: Others (CTS maps, DP reports)",
+    "26": "8 - Promoter PAN card and finance Others",
+    "10": "10 - Layout and IOD certificates",
+    "16": "16 - Engineer certificate (Form 2)",
+    "15": "17 - Architect certificate (Form 1)"
+  },
+  "skipApiKinds": {
+    "getAgentByProjectId.registrationCertificate": "5 - Real-estate agent registration certificates",
+    "getProjectProformaLetterDetails.proformaLetterOriginal": "11 - Proforma allotment letter and agreement for sale",
+    "getPromoterAddressDetails.addressProof": "25 - Promoter address proof",
+    "getProjectGeneralDetailsByProjectId.receipt": "20 - Registration fee payment receipt",
+    "getStatusForProjectPreview.registrationCertificate": "27 - Registration certificate (preview copy)"
+  }
+}

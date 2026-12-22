@@ -1,0 +1,5 @@
+{
+  "note": "Project types excluded from the 2026 archive and from further downloads. Shared by Mumbai and Pune.",
+  "dropTypes": ["Commercial", "Plotted"],
+  "keepTypes": ["Residential / Group Housing", "Mixed", "Others"]
+}

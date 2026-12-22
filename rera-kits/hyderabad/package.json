@@ -1,0 +1,25 @@
+{
+  "name": "rera-kit-hyderabad",
+  "private": true,
+  "description": "TG-RERA Greater Hyderabad listing pull (multi-district + housing types), 2026 scope, PDFs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "probe": "node scripts/probe-tg-search.js",
+    "pull": "node scripts/pull-tg-rera-listings.js",
+    "scope": "node scripts/enrich-tg-scope-2026.js",
+    "hyderabad": "node scripts/run-tg-pipeline.js",
+    "hyderabad:listings": "node scripts/pull-tg-rera-listings.js",
+    "hyderabad:details": "node scripts/fetch-tg-details.js",
+    "hyderabad:wave1": "set WAVE=1&& node scripts/fetch-tg-details.js",
+    "hyderabad:wave2": "set WAVE=2&& node scripts/fetch-tg-details.js",
+    "daily-2026": "node scripts/daily-tg-2026-sync.js --incremental --pdfs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "nodemailer": "^7.0.13",
+    "playwright": "^1.62.1",
+    "pngjs": "^7.0.0"
+  }
+}

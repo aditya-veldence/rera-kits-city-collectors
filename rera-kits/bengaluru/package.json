@@ -1,0 +1,24 @@
+{
+  "name": "rera-kit-bengaluru",
+  "private": true,
+  "description": "K-RERA (Bengaluru Urban + Rural) listing pull, 2026 scope and two-wave document download",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "pull": "node scripts/pull-k-rera-upcoming.js",
+    "pull:full": "node scripts/pull-k-rera-full.js",
+    "sync": "node scripts/sync-k-rera-new-filings.js --since=2026-01-01",
+    "merge": "node scripts/merge-lists.js && node scripts/build-rera-2026-buckets.js",
+    "scope": "node scripts/build-rera-2026-scope.js",
+    "detect-new": "node scripts/detect-new-rera-2026.js",
+    "nightly": "node scripts/run-rera-2026-nightly.js",
+    "nightly:local": "node scripts/run-rera-2026-nightly.js --skip-publish",
+    "nightly:plan": "node scripts/run-rera-2026-nightly.js --dry-run",
+    "watch:prestige-indavara": "node ../watch/prestige-indavara-krera-watch.cjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.6.1",
+    "playwright": "^1.62.1"
+  }
+}

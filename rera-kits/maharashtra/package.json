@@ -1,0 +1,21 @@
+{
+  "name": "rera-kit-maharashtra",
+  "private": true,
+  "description": "MahaRERA (Mumbai + Pune) listing, registration-date and document download flow",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "mumbai": "node scripts/run-maha-pipeline.js",
+    "mumbai:listings": "node scripts/pull-maha-rera-listings.js",
+    "mumbai:enrich": "node scripts/enrich-maha-registration.js",
+    "mumbai:approved": "node scripts/build-maha-approved-2026.js",
+    "mumbai:details": "node scripts/fetch-maha-details.js --scope=approved-2026",
+    "pune": "set MAHA_REGION=pune&& node scripts/run-maha-pipeline.js",
+    "pune:details": "set MAHA_REGION=pune&& node scripts/fetch-maha-details.js --scope=approved-2026"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1",
+    "pngjs": "^7.0.0"
+  }
+}

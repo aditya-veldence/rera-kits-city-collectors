@@ -1,0 +1,14 @@
+node_modules/
+.env.local
+projects/
+projects-2026/
+
+lists/*.log
+lists/*.jsonl
+lists/up-listings.json
+lists/haryana-listings.json
+lists/approved-2026.json
+lists/*-progress.json
+lists/*-pull-progress.json
+
+scripts/_probe-*

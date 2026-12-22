@@ -1,0 +1,88 @@
+{
+  "discoveredAt": "2026-10-09T08:50:26.959Z",
+  "source": "publicpage/main.js",
+  "documentSectionNames": [
+    "Project_Finance",
+    "Project_Legal",
+    "Project_Technical"
+  ],
+  "legalDocumentTypeIdsFromUi": [27, 29, 30, 51],
+  "legalTypeLabels": {
+    "29": "Legal Title report",
+    "30": "Declaration Form B",
+    "51": "Land Ownership Document"
+  },
+  "getUploadedDocumentsCalls": [
+    {
+      "raw": "projectId:this.currentProjectId,documentSectionNmae:\"Project_Finance\",documentTypeId:[71,72]",
+      "section": "Project_Finance",
+      "documentTypeIds": "71,72"
+    },
+    {
+      "raw": "projectId:this.currentProjectId,documentSectionName:\"Project_Technical\",documentTypeId:[10,11,12,13,52]",
+      "section": "Project_Technical",
+      "documentTypeIds": "10,11,12,13,52"
+    },
+    {
+      "raw": "projectId:this.currentProjectId,documentSectionNmae:\"Project_Technical\",documentTypeId:[31]",
+      "section": "Project_Technical",
+      "documentTypeIds": "31"
+    }
+  ],
+  "uiSectionHeadersLikely": [
+    "Bank Name ",
+    "Bank Address",
+    "Designated Collection Bank Account",
+    "Designated Separate Bank Account",
+    "Designated Transaction Bank Account",
+    "Upload Date and Time",
+    "Files not uploaded",
+    "Full Name of the Planning Authority",
+    "Documents Name",
+    "Upload Date and Time ",
+    "Promoter Land-Owner Type",
+    "Legal Documents",
+    "Uploaded Documents (For Promoter)",
+    "Documents",
+    "Identification of Building/ Wing as per Sanctioned Plan ",
+    "Identification of Wing as per Sanctioned Plan ",
+    "Identification of Building/ Wing as per Sanctioned Plan",
+    "No Files have been uploaded yet ",
+    "Other Technical Documents",
+    "Document Name",
+    "Document(s)",
+    "Document Type",
+    "Certificate Download",
+    "Planning Authority",
+    "CC/NA Order Document ",
+    "Supporting Document",
+    "Document Library",
+    "Uploaded Date",
+    "Promoter Landowner ",
+    "Promoter Documents",
+    "Other Legal Documents",
+    "Uploaded File",
+    "Technical Documents",
+    "Uploaded File Name",
+    "Bank Details",
+    "Financial Encumberance Documents",
+    "Other Financial Document(s)",
+    "MahaRERA Certificate No. ",
+    "Uploaded Orders",
+    "Preventive Injunction Interim Order Document Name",
+    "Promoter Investor Type",
+    "Promoter Land-Owner Details",
+    "Promoter Land Details",
+    "Promoter Land-owner Land Details"
+  ],
+  "downloadMechanisms": [
+    "downloadDocumentForPublicView",
+    "getFile(documentId)",
+    "http-blob-download"
+  ],
+  "notes": [
+    "Promoter Documents table → getUploadedDocuments + Project_Legal (see getFileList in legal module).",
+    "Eye View → DMS downloadDocumentForPublicView with documentId from upload row.",
+    "Public view may require CAPTCHA session; some endpoints return 401 without it."
+  ]
+}

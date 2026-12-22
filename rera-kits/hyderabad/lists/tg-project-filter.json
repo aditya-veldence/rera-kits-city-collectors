@@ -1,0 +1,4 @@
+{
+  "note": "Excluded from 2026 archive when project type is known on PrintPreview. Pulled types: Residential, Mixed, Residential - TGHB.",
+  "excludeTypes": ["Commercial", "Plotted Development"]
+}

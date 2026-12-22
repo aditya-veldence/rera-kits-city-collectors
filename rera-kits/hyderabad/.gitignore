@@ -1,0 +1,5 @@
+node_modules/
+.env.local
+projects-2026/
+lists/*
+!lists/tg-project-filter.json

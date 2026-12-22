@@ -1,0 +1,16 @@
+{
+  "districts": [
+  {
+    "key": "ghaziabad",
+    "portalName": "Ghaziabad",
+    "cities": ["Ghaziabad"]
+  },
+  {
+    "key": "noida",
+    "portalName": "Gautam Buddha nagar",
+    "cities": ["Noida", "Greater Noida"]
+  }
+],
+  "sourceUrl": "https://www.up-rera.in/frm_allprojectdistrictwise.aspx",
+  "notes": "Portal label is case-sensitive: use Gautam Buddha nagar (not Budh Nagar)."
+}

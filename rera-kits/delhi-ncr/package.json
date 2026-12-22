@@ -1,0 +1,28 @@
+{
+  "name": "rera-kit-delhi-ncr",
+  "private": true,
+  "description": "Delhi NCR RERA — UP-RERA (Noida, Ghaziabad), HARERA (Gurugram), Delhi RERA — 2026 residential pipeline",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "probe:up": "node scripts/probe-up.js",
+    "probe:haryana": "node scripts/probe-haryana.js",
+    "probe:delhi": "node scripts/probe-delhi.js",
+    "pull:up": "node scripts/pull-up-listings.js",
+    "pull:haryana": "node scripts/pull-haryana-listings.js",
+    "scope:up": "node scripts/build-approved-2026.js --region=up",
+    "scope:haryana": "node scripts/build-approved-2026.js --region=haryana",
+    "haryana:details": "node scripts/fetch-haryana-details.js",
+    "haryana:wave1": "set WAVE=1&& node scripts/fetch-haryana-details.js",
+    "haryana:wave2": "set WAVE=2&& node scripts/fetch-haryana-details.js",
+    "up:details": "node scripts/fetch-up-details.js",
+    "up:wave1": "set WAVE=1&& node scripts/fetch-up-details.js",
+    "up:wave2": "set WAVE=2&& node scripts/fetch-up-details.js",
+    "gurugram": "node scripts/run-ncr-pipeline.js --region=haryana",
+    "noida-ghaziabad": "node scripts/run-ncr-pipeline.js --region=up"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}

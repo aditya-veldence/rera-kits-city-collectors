@@ -1,0 +1,1 @@
+module.exports = require("../../../maharashtra/scripts/lib/maha-doc-folders");
